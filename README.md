@@ -16,7 +16,7 @@ Parking lots in the field. Websites that bring calls. A money app in plain Engli
 <a href="https://youtube.com/@ravfia"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="30" alt="YouTube" /></a>&nbsp;&nbsp;
 <a href="https://instagram.com/kamhypeofficial"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="30" alt="Instagram" /></a>&nbsp;&nbsp;
 <a href="https://facebook.com/kamhypeofficial"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="30" alt="Facebook" /></a>&nbsp;&nbsp;
-<a href="https://linkedin.com/in/kurtanthonymorales"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="30" alt="LinkedIn" /></a>&nbsp;&nbsp;
+<a href="https://linkedin.com/in/kurtanthonymorales"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;
 <a href="https://g.dev/KurtMorales"><img src="https://cdn.simpleicons.org/google/4285F4" width="30" alt="Google Developer" /></a>
 
 </div>
