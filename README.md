@@ -82,10 +82,8 @@ rule: Value first before money. Better family. Better business.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kurtmorales-tech&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub stats" />
 <img src="https://streak-stats.demolab.com?user=kurtmorales-tech&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kurtmorales-tech&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=kurtmorales-tech&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph" />
 
 </div>
