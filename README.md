@@ -50,15 +50,14 @@ rule: Value first before money. Better family. Better business.
 
 ## 🚀 Featured repos
 
-<div align="center">
+| Repo | What it does |
+|---|---|
+| **[strict-lint](https://github.com/Kacmnetworkk/strict-lint)** | Native lint, project test, and policy checks for terminals and CI |
+| **[ravf](https://github.com/kurtmorales-tech/ravf)** | Ravfia on Solana devnet — Anchor, Rust, TypeScript |
+| **[modern-kurtmorales](https://github.com/kurtmorales-tech/modern-kurtmorales)** | Portfolio — React, TypeScript, Vite, Tailwind |
+| **[kamhype-bun](https://github.com/kurtmorales-tech/kamhype-bun)** | Personal site — Bun + TypeScript, zero dependencies |
+| **[ravfia-token](https://github.com/kurtmorales-tech/ravfia-token)** | Ravfia Coin token assets and metadata — Solana devnet |
 
-<a href="https://github.com/Kacmnetworkk/strict-lint"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kacmnetworkk&repo=strict-lint&theme=tokyonight&hide_border=true" alt="strict-lint" /></a>
-<a href="https://github.com/kurtmorales-tech/ravf"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kurtmorales-tech&repo=ravf&theme=tokyonight&hide_border=true" alt="ravf" /></a>
-<a href="https://github.com/kurtmorales-tech/modern-kurtmorales"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kurtmorales-tech&repo=modern-kurtmorales&theme=tokyonight&hide_border=true" alt="modern-kurtmorales" /></a>
-<a href="https://github.com/kurtmorales-tech/kamhype-bun"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kurtmorales-tech&repo=kamhype-bun&theme=tokyonight&hide_border=true" alt="kamhype-bun" /></a>
-<a href="https://github.com/kurtmorales-tech/ravfia-token"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kurtmorales-tech&repo=ravfia-token&theme=tokyonight&hide_border=true" alt="ravfia-token" /></a>
-
-</div>
 
 <details>
 <summary><h3>🛠️ More of the stack I run</h3></summary>
