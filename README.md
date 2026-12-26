@@ -45,12 +45,14 @@ rule: Value first before money. Better family. Better business.
 | **Ravfia** | Money in, money out, who owes you, what you pay next. One look. | [ravfia-neobank.pages.dev](https://ravfia-neobank.pages.dev) |
 | **Ravfia Line Striping** | Parking lot striping in Las Vegas, free estimates | [linestriping.ravfia.com](https://linestriping.ravfia.com) |
 | **kmwebdesign** | Fast websites for contractors who need calls, not clicks | [kurtmorales.kmwebdesign.xyz](https://kurtmorales.kmwebdesign.xyz) |
+| **strict-lint** | Native lint, project test, and policy checks for terminals and CI | [github.com/Kacmnetworkk/strict-lint](https://github.com/Kacmnetworkk/strict-lint) |
 | **Morning Brief of Kamhype** | Daily tech, AI, web and small-business briefing | [youtube.com/@ravfia](https://youtube.com/@ravfia) |
 
 ## 🚀 Featured repos
 
 <div align="center">
 
+<a href="https://github.com/Kacmnetworkk/strict-lint"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kacmnetworkk&repo=strict-lint&theme=tokyonight&hide_border=true" alt="strict-lint" /></a>
 <a href="https://github.com/kurtmorales-tech/ravf"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kurtmorales-tech&repo=ravf&theme=tokyonight&hide_border=true" alt="ravf" /></a>
 <a href="https://github.com/kurtmorales-tech/modern-kurtmorales"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kurtmorales-tech&repo=modern-kurtmorales&theme=tokyonight&hide_border=true" alt="modern-kurtmorales" /></a>
 <a href="https://github.com/kurtmorales-tech/kamhype-bun"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kurtmorales-tech&repo=kamhype-bun&theme=tokyonight&hide_border=true" alt="kamhype-bun" /></a>
